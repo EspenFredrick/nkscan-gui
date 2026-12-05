@@ -50,7 +50,7 @@ sudo cp ~/.cargo/bin/nkscan /usr/local/bin/nkscan
 
 ### 2. Install NKScan
 
-Download `NKScan-gui-x.y.zip` from this repo's **Releases** page, unzip it, and move `NKScan.app` to your Applications folder.
+Download `NKScan-gui-x.y.zip` from this repo's [**Releases**](https://github.com/EspenFredrick/nkscan-gui/releases/latest) page, unzip it, and move `NKScan.app` to your Applications folder.
 
 The app isn't notarized by Apple, so macOS blocks it the first time you open it. To allow it, open **System Settings → Privacy & Security** and click **Open Anyway**. You can also run:
 
