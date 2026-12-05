@@ -17,7 +17,7 @@
 
 NKScan is a **graphical front end** for [**nkscan**](https://github.com/activexray/nkscan), an open-source driver for Nikon Coolscan film scanners. NKScan contains no scanner code of its own. It builds an `nkscan` command from the options you pick, runs it, and shows progress, previews and the log as frames come in. All the scanning work is done by nkscan.
 
-[NKScan window](docs/screenshot.png)
+![NKScan window](docs/screenshot.png)
 
 ## Requirements
 
