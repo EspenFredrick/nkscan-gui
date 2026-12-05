@@ -5,7 +5,7 @@
 <h1 align="center">NKScan</h1>
 
 <p align="center">
-  A small macOS app for scanning 35 mm film on a Nikon Coolscan.
+  A small macOS wrapper for scanning 35 mm film on a Nikon Coolscan.
 </p>
 
 <p align="center">
